@@ -1,0 +1,37 @@
+### Python packaging
+http://python-packaging.readthedocs.org/en/latest/
+
+### Gitlab installation issue with upstart
+http://stackoverflow.com/questions/23810498/gitlab-installation-on-debian-wheezy-fails-demanding-initctl
+
+### Unable to connect to upstart while installing gitlab
+https://www.nesono.com/node/368
+
+### Gitlab issue stuck
+https://gitlab.com/gitlab-org/omnibus-gitlab/issues/191
+
+solves by running
+
+`'sudo /opt/gitlab/embedded/bin/runsvdir-start' `
+
+in another ssh session
+
+https://gitlab.com/gitlab-org/omnibus-gitlab/issues/117
+
+### Find and replace occurrence of string in a directory recursively
+
+`grep -rl 'string 1' dir-path | xargs sed -i 's/string 1/string 2/g'`
+
+http://vasir.net/blog/ubuntu/replace_string_in_multiple_files
+
+### Given two directories find identical files
+`diff -srq dir1/ dir2/ | grep identical`
+
+http://stackoverflow.com/questions/10087571/given-two-directory-trees-how-to-find-which-files-are-the-same
+
+### Count all lines recursively in a directory
+`find . -name '*.java' | xargs wc -l`
+
+One liner
+
+`( find . -name '*.java' -print0 | xargs -0 cat ) | wc -l`
