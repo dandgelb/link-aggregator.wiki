@@ -35,3 +35,7 @@ http://stackoverflow.com/questions/10087571/given-two-directory-trees-how-to-fin
 One liner
 
 `( find . -name '*.java' -print0 | xargs -0 cat ) | wc -l`
+
+### Gitlab "remote: GitLab: You don't have permission" issue
+
+https://gitlab.com/gitlab-org/gitlab-recipes/issues/27
