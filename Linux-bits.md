@@ -39,3 +39,6 @@ One liner
 ### Gitlab "remote: GitLab: You don't have permission" issue
 
 https://gitlab.com/gitlab-org/gitlab-recipes/issues/27
+
+### node installation ubuntu 15.10
+http://fadawar.logdown.com/posts/306683-how-to-install-nodejs-npm-bower-and-gulp-on-ubuntu-15-10
