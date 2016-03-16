@@ -42,3 +42,6 @@ https://gitlab.com/gitlab-org/gitlab-recipes/issues/27
 
 ### node installation ubuntu 15.10
 http://fadawar.logdown.com/posts/306683-how-to-install-nodejs-npm-bower-and-gulp-on-ubuntu-15-10
+
+### Install Oracle JDK 1.7 on Ubuntu 
+https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get
