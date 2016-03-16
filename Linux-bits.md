@@ -45,3 +45,7 @@ http://fadawar.logdown.com/posts/306683-how-to-install-nodejs-npm-bower-and-gulp
 
 ### Install Oracle JDK 1.7 on Ubuntu 
 https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-with-apt-get
+
+### Solve jenkins error: 'ECONFLICT Unable to find suitable version for jquery'
+http://stackoverflow.com/questions/28469163/econflict-unable-to-find-suitable-version-for-jquery-foundation
+
