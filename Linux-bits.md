@@ -49,3 +49,8 @@ https://www.digitalocean.com/community/tutorials/how-to-install-java-on-ubuntu-w
 ### Solve jenkins error: 'ECONFLICT Unable to find suitable version for jquery'
 http://stackoverflow.com/questions/28469163/econflict-unable-to-find-suitable-version-for-jquery-foundation
 
+### Jenkins restart from web url
+[jenkins_url]/safeRestart. – This will restart Jenkins after the current builds have completed.
+[jenkins_url]/restart – This will force a restart. Builds will not wait to complete.
+http://samuelhaddad.com/2013/05/17/restart-jenkins-from-web-interface/
+
