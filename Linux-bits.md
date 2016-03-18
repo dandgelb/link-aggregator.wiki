@@ -56,7 +56,7 @@ http://samuelhaddad.com/2013/05/17/restart-jenkins-from-web-interface/
 
 ### bash shell after login
 add to ~/.profile
-
+`
 # ~/.profile: executed by the command interpreter for login shells.
 # This file is not read by bash(1), if ~/.bash_profile or ~/.bash_login
 # exists.
@@ -79,6 +79,7 @@ fi
 if [ -d "$HOME/bin" ] ; then
     PATH="$HOME/bin:$PATH"
 fi
+`
 
 case $- in
   *i*)
