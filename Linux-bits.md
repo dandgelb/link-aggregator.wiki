@@ -59,3 +59,7 @@ add to ~/.profile
 
 ### Server Monitoring tools
 https://blog.serverdensity.com/80-linux-monitoring-tools-know/
+
+### Delete remote branch - git
+git push origin --delete <branchName>
+http://stackoverflow.com/questions/2003505/delete-a-git-branch-both-locally-and-remotely
