@@ -66,14 +66,24 @@ http://stackoverflow.com/questions/2003505/delete-a-git-branch-both-locally-and-
 
 ### Eclipse + Graphviz
 https://www2.eecs.berkeley.edu/Pubs/TechRpts/2013/EECS-2013-176.pdf
+
 https://github.com/abstratt/eclipsegraphviz
+
 http://archive.oreilly.com/pub/post/graphviz_why_draw_when_you_can.html
+
 https://img.sauf.ca/pictures/2016-04-11/becb485fb73a72fa6941531e3b92bbac.pdf
+
 https://github.com/jrfonseca/xdot.py
+
 https://github.com/zamzam/PetriNetSim
+
 https://gephi.org/screenshots/
+
 http://blockdiag.com/en/blockdiag/index.html
+
 http://ieeexplore.ieee.org/document/1209234/?reload=true&tp=&arnumber=1209234&url=http:%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D1209234
+
 https://github.com/tbielawa/PAD-XMPP/tree/master/Graph
+
 https://github.com/tbielawa/Taboot/tree/master/Graph
 
